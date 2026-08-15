@@ -152,3 +152,7 @@ test-results/
 # Nx
 .nx/cache
 .nx/workspace-data
+
+# Claude Code agent session state (regenerates per session; can capture
+# prompt content verbatim, so it must never be committed)
+.claude/memories/
